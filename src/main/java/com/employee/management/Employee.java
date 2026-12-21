@@ -1,8 +1,17 @@
+
 package com.employee.management;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name = "employees")
 public class Employee {
 
+    @Id
     private int id;
+
     private String name;
     private String department;
     private double salary;
@@ -49,3 +58,4 @@ public class Employee {
         this.salary = salary;
     }
 }
+
